@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Store — Product Listing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>📚Fantasy World</h1>
+    <p class="tagline">Find your next favorite read</p>
+  </header>
+
+  <main class="container">
+    <!-- Filters -->
+    <section class="filters" aria-label="Filters">
+      <div class="filter-row">
+        <div class="filter">
+          <label for="search">Search Title</label>
+          <input id="search" type="text" placeholder="e.g. Atomic Habits" />
+        </div>
+
+        <div class="filter">
+          <label for="owner">Author</label>
+          <select id="owner">
+            <option value="">All authors</option>
+          </select>
+        </div>
+
+        <div class="filter">
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter">
+          <label for="priceMin">Min Price</label>
+          <input id="priceMin" type="number" min="0" step="1" placeholder="0" />
+        </div>
+
+        <div class="filter">
+          <label for="priceMax">Max Price</label>
+          <input id="priceMax" type="number" min="0" step="1" placeholder="9999" />
+        </div>
+
+        <div class="filter">
+          <label for="sortBy">Sort</label>
+          <select id="sortBy">
+            <option value="">Default</option>
+            <option value="priceAsc">Price: Low → High</option>
+            <option value="priceDesc">Price: High → Low</option>
+            <option value="titleAsc">Title: A → Z</option>
+            <option value="titleDesc">Title: Z → A</option>
+          </select>
+        </div>
+
+        <button id="clearFilters" class="btn secondary" aria-label="Clear filters">
+          Clear Filters
+        </button>
+      </div>
+    </section>
+
+    <!-- Results count -->
+    <div class="results-bar" role="status" aria-live="polite">
+      <span id="resultsCount">0</span> books found
+    </div>
+
+    <!-- Product Grid -->
+    <section id="grid" class="grid" aria-label="Books grid">
+      <!-- Cards rendered by JS -->
+    </section>
+  </main>
+
+  <!-- Quick View Modal -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" aria-hidden="true"></div>
+  <dialog id="quickView" class="modal" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+
+    <div class="modal-body">
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-info">
+        <h2 id="modalTitle"></h2>
+        <p id="modalOwner"></p>
+        <p id="modalCategory"></p>
+        <p class="price" id="modalPrice"></p>
+        <p id="modalDesc"></p>
+
+        <div class="modal-actions">
+          <button id="prevBtn" class="btn" aria-label="Previous product">← Previous</button>
+          <button id="nextBtn" class="btn" aria-label="Next product">Next →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Book Store • My Project</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

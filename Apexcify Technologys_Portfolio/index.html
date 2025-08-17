@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | MERN Stack Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+        
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+     <div class="menu-toggle" id="menu-toggle">☰</div>
+   
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <img src="assets/profile.jpeg" alt="My Avatar" class="avatar">
+      <div class="hero-text">
+        <h1>Hello, I'm <span>Syeda Reja Fatima</span></h1>
+        <h2 class="role">MERN Stack Developer</h2>
+        <p>I build responsive web apps using MongoDB, Express, React, and Node.js</p>
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate Full-Stack Developer who loves turning ideas into interactive and impactful web applications. ✨
+      Driven by curiosity, I’m always exploring new technologies and leveling up my skills. 🚀
+      What defines me most is my never-give-up attitude — challenges only motivate me to push harder and accomplish
+      every task I take on. 💡
+      For me, development is not just coding; it’s about creating experiences that solve real problems and inspire
+      users. 🌍
+    </p>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section id="skills" class="skills">
+    <h2>💻 Skills</h2>
+    <p>Technologies & Tools I use as a MERN Stack Developer</p>
+
+    <div class="skills-grid">
+      <!-- Frontend -->
+      <div class="skill-category">
+        <h3>Frontend</h3>
+        <div class="icons">
+          <i class="fab fa-html5" title="HTML5"></i>
+          <i class="fab fa-css3-alt" title="CSS3"></i>
+          <i class="fab fa-js" title="JavaScript"></i>
+          <i class="fab fa-react" title="React.js"></i>
+          <i class="fab fa-bootstrap" title="Bootstrap"></i>
+          <img src="https://img.icons8.com/color/48/000000/tailwind_css.png" title="Tailwind CSS" />
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="skill-category">
+        <h3>Backend</h3>
+        <div class="icons">
+          <i class="fab fa-node-js" title="Node.js"></i>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" title="Express.js" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" title="MongoDB" />
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-category">
+        <h3>Tools & Others</h3>
+        <div class="icons">
+          <i class="fab fa-git-alt" title="Git"></i>
+          <i class="fab fa-github" title="GitHub"></i>
+          <i class="fab fa-npm" title="NPM"></i>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="VS Code" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" title="Postman" />
+          <img src="https://img.icons8.com/color/48/000000/firebase.png" title="Firebase" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+
+      <div class="project-card">
+        <h3>Task Management App</h3>
+        <p>Built with React, Node, Express, and MongoDB.</p>
+        <div class="project-links">
+          <a href="https://hackathon-track-in-task-system.vercel.app/" target="_blank" class="btn">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+          <a href="https://github.com/Rija2005/Hackathon-TrackIn-System" target="_blank" class="btn-outline">
+            <i class="fab fa-github"></i> Source Code
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Employee Dashboard</h3>
+        <p>Full-stack MERN project with JWT authentication.</p>
+        <div class="project-links">
+          <a href="https://employee-manage-system-rho.vercel.app" target="_blank" class="btn">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+          <a href="https://github.com/Rija2005/Employee-Manage-System" target="_blank" class="btn-outline">
+            <i class="fab fa-github"></i> Source Code
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>Build with HTML CSS JS</p>
+        <div class="project-links">
+          <a href="https://weather-9dzeqm8y1-rijas-projects-c1887af5.vercel.app/" target="_blank" class="btn">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+          <a href="https://github.com/Rija2005/Weather-web" target="_blank" class="btn-outline">
+            <i class="fab fa-github"></i> Source Code
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Online Mart</h3>
+        <p>Build with HTML CSS JS</p>
+        <div class="project-links">
+          <a href="https://online-store-five-rust.vercel.app" target="_blank" class="btn">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+          <a href="https://github.com/Rija2005/Online-mart-tanstack" target="_blank" class="btn-outline">
+            <i class="fab fa-github"></i> Source Code
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="resume-section">
+    <h2>My Resume</h2>
+    <p>You can view or download my detailed resume below:</p>
+    <a href="assets/resume.pdf" target="_blank" class="btn">
+      <i class="fas fa-file-pdf"></i> View Resume
+    </a>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Lets Work Together</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <!-- Social Links -->
+    <div class="social-links">
+      <a href="https://github.com/Rija2005" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/syeda-rija-fatima-82b85630a/" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61552079979562" target="_blank">
+        <i class="fab fa-facebook"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Portfolio | Built with ❤️</p>
+  </footer>
+
+  <script>
+    // Navbar toggle for mobile
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+</body>
+
+</html>
